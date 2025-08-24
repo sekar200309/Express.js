@@ -1,0 +1,29 @@
+20250723	12:13:36	990f3b91-6002-4ada-a083-02272d3ac6c1	GET /
+20250723	12:13:36	112c8c3d-2003-43d3-972f-6c7b129025e4	GET /.well-known/appspecific/com.chrome.devtools.json
+20250723	12:13:36	78cb5da9-cf06-4d78-8f55-f9937065beab	GET /css/style.css
+20250723	12:15:14	acf2a4f7-2edd-43b3-8dab-a1d282c1e0a2	GET undefined /
+20250723	12:15:14	babfa54c-f584-47b2-aebb-00743714d046	GET undefined /.well-known/appspecific/com.chrome.devtools.json
+20250723	12:15:14	87f12e2b-c6ba-4738-9cea-b565b72100d8	GET undefined /css/style.css
+20250723	12:20:04	4c7dde34-6eed-4b97-812f-292926a2baf4	GET undefined /new-page
+20250723	12:20:05	01cd2b33-e21c-4159-9b50-cfff711523ba	GET undefined /.well-known/appspecific/com.chrome.devtools.json
+20250723	12:20:05	9e1cb90f-9285-404c-bdfc-47a99cd98faf	GET undefined /css/style.css
+20250723	12:20:05	77624a58-7855-4552-8a9f-06fd02261e64	GET undefined /img/img1.jpg
+20250723	12:20:54	3c2b14c7-2029-4970-804c-dd6c315ba970	GET undefined /new-page
+20250723	12:20:54	122d7488-8947-4e7a-aa03-c1f3088486f1	GET undefined /.well-known/appspecific/com.chrome.devtools.json
+20250723	12:20:54	8ede2eb4-04fa-4ec2-93a7-f7ca2c2ee402	GET undefined /css/style.css
+20250723	12:20:54	00e72d3d-e93a-4cca-b9b6-13a3e50a51d1	GET undefined /img/img1.jpg
+20250723	12:27:03	6574dc73-33af-42d3-992f-cd720fe43274	GET undefined /
+20250723	12:27:42	936123c7-5bfc-4060-beab-51368c835ffe	GET undefined /
+20250723	12:27:52	081145c9-824e-46dc-9810-e5ea234cf93c	GET undefined /
+20250723	12:27:52	64fa59ce-2870-48b4-8f1a-f144407a56f4	GET undefined /.well-known/appspecific/com.chrome.devtools.json
+20250723	12:27:52	780bdcea-0001-4651-9d82-790c34cd8817	GET undefined /css/style.css
+20250723	12:27:58	84ceb57a-2d96-4808-a7d3-06b26a1ab042	GET undefined /
+20250723	12:28:28	226066b3-9cb4-4b87-8884-528c089db38e	GET undefined /
+20250723	12:28:28	d32a4990-d11a-464b-a657-a6bba83aeb8d	GET undefined /.well-known/appspecific/com.chrome.devtools.json
+20250723	12:28:28	199002ce-58d9-4e73-baca-58184fa5687d	GET undefined /css/style.css
+20250723	12:29:06	d7682df2-70e2-4462-b54a-3437f8a2a41b	OPTIONS undefined /
+20250723	12:29:06	7e32ffe8-6a78-4f9b-aeed-f1fa009e782e	GET undefined /
+20250723	12:29:32	7df61f32-40a1-4416-82fa-5ef3250144da	OPTIONS undefined /
+20250723	12:29:32	4ea54f2c-7d6a-46ae-9ef2-a7941e3d2729	GET undefined /
+20250723	12:30:31	dc93228e-102c-493d-84c7-d004a69c0757	OPTIONS	https://www.google.com	/
+20250723	12:30:31	76c91a44-55c4-4ed1-8945-166f327c101f	GET	https://www.google.com	/
